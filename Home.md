@@ -6,6 +6,6 @@
 
 - [*Rathalos*](https://github.com/PolDomingo2C/GitHub_PolDomingo_2C/wiki/Rathalos)
 
-- [Nergigante](https://github.com/PolDomingo2C/GitHub_PolDomingo_2C/wiki/Nergigante)
+- [*Nergigante*](https://github.com/PolDomingo2C/GitHub_PolDomingo_2C/wiki/Nergigante)
 
-- [Fatalis](https://github.com/PolDomingo2C/GitHub_PolDomingo_2C/wiki/Fatalis)
+- [*Fatalis*](https://github.com/PolDomingo2C/GitHub_PolDomingo_2C/wiki/Fatalis)
