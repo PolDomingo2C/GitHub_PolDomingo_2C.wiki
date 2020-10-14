@@ -8,4 +8,4 @@
 
 - [Nergigante](https://github.com/PolDomingo2C/GitHub_PolDomingo_2C/wiki/Nergigante)
 
-- [Fatalis](https://github.com/PolDomingo2C/GitHub_PolDomingo_2C/blob/master/Wikisource/Logo.jpg)
+- [Fatalis](https://github.com/PolDomingo2C/GitHub_PolDomingo_2C/wiki/Fatalis)
