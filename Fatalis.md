@@ -1,7 +1,11 @@
-![](https://github.com/PolDomingo2C/GitHub_PolDomingo_2C/blob/master/Wikisource/Fatalis.png)
+![](https://github.com/PolDomingo2C/GitHub_PolDomingo_2C/blob/master/Wikisource/Fatalis.png)| 1
 --- | --- | ---
 *Still* | `renders` | **nicely**
 1 | 2 | 3
+
+
+
+
 
 
 
