@@ -4,7 +4,7 @@
 
 ## Monster List:
 
-- [Rathalos](https://github.com/PolDomingo2C/GitHub_PolDomingo_2C/wiki/Rathalos)
+- [*Rathalos*](https://github.com/PolDomingo2C/GitHub_PolDomingo_2C/wiki/Rathalos)
 
 - [Nergigante](https://github.com/PolDomingo2C/GitHub_PolDomingo_2C/wiki/Nergigante)
 
